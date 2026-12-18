@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build & TypeScript caches
+dist/
+*.tsbuildinfo
+
+# Godot editor & local export caches
+.godot/
+export/
+*.import
+
+# Test & coverage
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
